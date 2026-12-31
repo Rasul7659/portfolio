@@ -1,0 +1,96 @@
+:root {--radius:24px}
+* {box-sizing:border-box}
+body,h1,h2,p,figure {margin:0}
+body {
+  color:var(--ink); background:var(--bg);
+  font:400 16px/1.5 "Helvetica Neue",Arial,sans-serif; -webkit-font-smoothing:antialiased;
+}
+button,a {font:inherit; color:inherit; text-align:left; cursor:pointer; padding:0; border:none; background:none; text-decoration:none; letter-spacing:inherit}
+:focus-visible {outline:2px solid currentColor; outline-offset:4px}
+img {display:block; width:100%; height:auto}
+h1,h2 {font-weight:500; line-height:1.22; letter-spacing:-.036em}
+.ext:after {content:""; display:block; width:.72em; height:.72em; background:currentColor; clip-path:polygon(0 10%,10% 0,100% 0,100% 90%,86% 96%,86% 24%,11% 100%,0 89%,76% 14%,0 14%)}
+.ext {display:flex; align-items:center; gap:10px}
+.ext:after {font-size:14px; color:var(--sub)}
+dialog {width:min(520px,92vw); max-height:88dvh; padding:36px; border:none; border-radius:24px; background:var(--dialog);color:var(--ink)}
+dialog::backdrop {background:#000a;backdrop-filter:blur(8px)}
+dialog p,dialog small {display:block; color:var(--sub); margin-top:16px}
+dialog h2 {padding-right:34px}
+dialog img {max-width:290px; margin:24px auto 0;border-radius:26px}
+dialog a {margin-top:24px}
+.close {position:absolute;top:15px;right:15px;font-size:26px;width:40px;height:40px;line-height:1;text-align:center;border-radius:50%;background:var(--panel)}
+body:has(dialog[open]) {overflow:hidden}
+.gallery {border-radius:var(--radius);overflow:hidden;background:#eceeed}
+.phone {border-radius:13%/6%}
+.eyebrow, figcaption, dt, .hint { color: var(--sub); font-size: .95rem; line-height: 1.4; }
+.lead { max-width: 62ch; font-size: clamp(1.1rem, 1.55vw, 1.35rem); letter-spacing: -.015em; line-height: 1.4; margin-top: .75em; }
+.hint { display: none; }
+.gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; gap: 4%; padding: 4.5% 6%; }
+.gallery.payment { grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr); gap: 9%; padding-inline: 14%; }
+.sheets { display: grid; gap: clamp(18px, 2.5vw, 40px); }
+.sheets > * { overflow: hidden; border-radius: clamp(16px, 2.25vw, 30px); background: white; }
+figcaption { margin-top: 14px; max-width: 82ch; }
+dt { margin-bottom: 5px; }
+@media(max-width:950px){.gallery,.gallery.payment{display:flex;align-items:center;overflow-x:auto;gap:6%;padding:7% 9%;scroll-snap-type:x mandatory}.gallery>*{width:min(94%,320px);flex:none;scroll-snap-align:center}.gallery.payment>.sheets{width:min(100%,380px)}.hint{display:block;margin-bottom:10px}}
+@media(max-width:374px){dialog{padding:26px}}
+@media(hover:hover){nav>*:hover,dialog a:hover{color:var(--sub)}}
+/* Сравнение двух вариантов пути заказа */
+#live {width:min(650px,94vw);padding:clamp(20px,4vw,36px)}
+#live figure {margin-block:24px}
+#live figcaption,.tracking figcaption {font-size:14px;line-height:1.45;margin:0 0 14px;color:var(--sub)}
+.routes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font-size:clamp(14px,1.4vw,17px)}
+.routes>div {border-radius:16px;background:var(--panel);padding:16px 10px}
+.routes b {display:block;padding-left:9px}
+.routes ol {padding:0;margin:12px 0 0;list-style:none}
+.routes li {padding:9px;line-height:1.3;border-radius:9px;overflow-wrap:anywhere}
+.routes li::before {content:"";display:inline-block;width:.44em;height:.44em;background:currentColor;border-radius:50%;margin:0 .55em .13em 0;opacity:.5}
+.routes [aria-current] {background:#e3ddfa;color:#39267b;font-weight:600}
+.routes [aria-current]::before {opacity:1}
+.routes>div:last-child [aria-current] {background:#c9f3da;color:#06482e}
+@media(max-width:440px){
+  .routes {gap:6px;font-size:13px}
+  .routes>div {padding:12px 4px}
+  .routes li,.routes b {padding-inline:6px}
+  .routes li::before {display:none}
+}
+.door-states { margin-top: 24px; }
+.door-states dl { display: grid; gap: 8px; margin: 10px 0 0; }
+.door-states dl > div {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--panel);
+}
+.door-states dt { color: inherit; font-weight: 600; }
+.door-states dd { color: var(--sub); margin: 0; font-size: .94rem; }
+.cart-zoom {
+  aspect-ratio: 600 / 145;
+  overflow: hidden;
+  border-radius: clamp(6px, 1.4vw, 18px);
+  background: #fff;
+  box-shadow: 0 8px 26px #10212716;
+}
+.cart-zoom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60.6%;
+}
+.door-taps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0;
+  margin: 16px 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+}
+.door-taps li {
+  display: grid;
+  gap: 4px;
+  padding: 12px clamp(6px, 2vw, 14px);
+  border-radius: 12px;
+  background: var(--panel);
+  font-size: clamp(.72rem, 2.45vw, .95rem);
+  line-height: 1.35;
+}
+.door-taps span { color: var(--sub); overflow-wrap: anywhere; }

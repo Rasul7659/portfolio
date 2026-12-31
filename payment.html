@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru" class="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Повторная оплата в «Близко» — Расул Зияудинов</title>
+  <meta name="description" content="Что показать покупателю, пока банк обрабатывает платёж, и как дать ему ещё одну попытку после отказа.">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body class="detail">
+  <header class="bar"><a href="index.html"><span class="initials" aria-hidden="true">РЗ</span>Расул Зияудинов</a><a href="index.html#work">Все проекты ↗</a><button data-open="contact">Контакты</button></header>
+  <dialog id="contact"><h2>Контакты</h2>
+    <p>Почта, Telegram и телефон доступны по кнопке «Контакты» вверху моего резюме.</p>
+    <a class="ext" href="https://budu.jobs/cv/p/60d36f4c-8652-42f7-af88-2271ff233d40" target="_blank" rel="noopener noreferrer">Открыть резюме</a>
+  </dialog>
+  <main class="story">
+    <header class="case-title">
+    <h1>Повторная оплата</h1>
+    <p>Как я разделил ожидание ответа банка и повторный платёж в «Близко»</p></header>
+    <div class="pair">
+    <section class="paper">
+    <h2>Банк ещё не ответил</h2>
+    <p>Иногда покупатель уже видит списание в приложении банка, а сервис доставки ещё ждёт подтверждения. Показывать ошибку в этот момент рано. Поэтому на экране ожидания нет кнопки повторной оплаты.</p>
+    <div class="sample">
+    <img src="assets/payment-wait.png" width="375" height="110" alt="Индикатор ожидания с подписью «Ожидаем ответа банка»"></div></section>
+    <section class="paper">
+    <h2>Банк отказал</h2>
+    <p>Если на карте не хватает денег, в сообщении есть два варианта — пополнить карту или сменить способ оплаты. Для смены есть кнопка прямо под объяснением.</p>
+    <div class="sample">
+    <div class="reason">
+            <img src="assets/payment-reason.png" width="600" height="90" alt="Недостаточно средств">
+            <img src="assets/payment-change.png" width="600" height="224" alt="Предложение пополнить карту или выбрать другой способ и кнопка «Сменить способ оплаты»">
+          </div></div></section></div>
+    <div class="split">
+    <section class="paper">
+    <h2>Что мешало повторить платёж</h2>
+    <p>После отказа на экране заказа оставалась надпись «Ожидает оплаты». Она не объясняла, что случилось с первой попыткой. Отдельной кнопки оплаты не было, а смену способа нужно было искать.</p>
+    <p>Я предположил, что меньше покупателей отменят заказ, если объяснить причину отказа и сразу предложить другой способ оплаты.</p></section>
+    <div class="paper centered">
+    <p class="lead">Я спроектировал два сценария для экрана заказа. После отказа банка покупатель может повторить платёж. Пока результат неизвестен, экран объясняет, почему нужно подождать.</p></div></div>
+    <h2 class="chapter">Пока идёт платёж</h2>
+    <div class="pair">
+    <figure>
+            <img src="assets/payment-processing.png" width="375" height="110" alt="Индикатор ожидания с подписью «Ждем оплату»">
+            <figcaption>Заказ ждёт оплаты. Пока идёт первая попытка, её результат неизвестен.</figcaption>
+          </figure>
+    <figure>
+            <img src="assets/payment-wait.png" width="375" height="110" alt="Индикатор ожидания с подписью «Ожидаем ответа банка»">
+            <figcaption>Платёж обрабатывает банк. Даже если деньги уже списаны, сервису нужно дождаться подтверждения.</figcaption>
+          </figure></div>
+    <h2 class="chapter">После отказа банка</h2>
+    <div class="paper centered">
+    <p>Таймер показывает, сколько времени осталось на новую попытку. Кнопка «Оплатить через СБП» ведёт к выбору банка. Другой способ можно выбрать здесь же, без повторного оформления заказа.</p></div>
+    <figure>
+      <p class="hint">Листайте макеты в сторону →</p>
+      <div class="gallery payment" tabindex="0" role="group" aria-label="Оплата после отказа банка" aria-describedby="payment-caption">
+        <div class="sheets">
+          <div class="reason">
+            <img src="assets/payment-reason.png" width="600" height="90" alt="Недостаточно средств">
+            <img src="assets/payment-change.png" width="600" height="224" alt="Предложение пополнить карту или выбрать другой способ и кнопка «Сменить способ оплаты»">
+          </div>
+          <img src="assets/payment-retry.png" width="600" height="578" alt="Оплата не прошла. Таймер, чат поддержки, смена способа оплаты, отмена заказа и кнопка «Оплатить через СБП»">
+        </div>
+        <img class="phone" src="assets/pay-bank.webp" width="600" height="1300" alt="Выбор банка для оплаты через СБП с поиском по названию">
+      </div>
+      <figcaption id="payment-caption">Причина отказа и кнопка смены способа оплаты — два фрагмента одного макета. Рядом показаны фрагмент экрана заказа с таймером и выбор банка для СБП.</figcaption>
+    </figure>
+    <div class="pair">
+    <section class="paper">
+    <h2>Что получилось</h2>
+    <p>Переход в приложение банка сам по себе не подтверждает оплату. В макетах для разработки указано, как по статусу заказа определить, когда показать ожидание, а когда предложить повторный платёж.</p></section>
+    <section class="paper">
+    <h2>Как проверить</h2>
+    <p>Главный критерий для проверки гипотезы — доля отмен среди заказов, по которым банк сообщил причину отказа. Второй — как часто покупатель в итоге оплатил тот же заказ, в том числе другим способом. Влияние отдельных экранов на отмены не установлено.</p></section></div>
+    <h2 class="more-title">Смотреть ещё</h2>
+    <div class="pair">
+    <a class="read-on" href="search.html">
+    <h3>Поиск товаров</h3>
+    <p>Как подсказки помогают уточнить категорию и завершить слово</p><span>Смотреть кейс</span>
+    <div class="peek">
+    <img src="assets/search-results.webp" alt=""></div></a>
+    <a class="read-on" href="index.html#work">
+    <h3>Все проекты</h3>
+    <p>Каталог, корзина, статус заказа и оценка товаров</p><span>На главную</span>
+    <div class="peek">
+    <img src="assets/home.webp" alt=""></div></a></div>
+    </main>
+</body>
+</html>

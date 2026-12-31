@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru" class="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Расул Зияудинов — продуктовый дизайнер</title>
+  <meta name="description" content="Дизайн приложения для доставки продуктов «Близко». Получение заказа, корзина, поиск и оплата.">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+<link rel="stylesheet" href="studio.css"></head>
+<body><header class="bar"><a href="index.html"><span class="initials" aria-hidden="true">РЗ</span>Расул Зияудинов</a><span>2026</span></header>
+<main>
+  <section class="intro">
+    <h1>Продуктовый дизайнер в «Близко»,<br> сервисе доставки продуктов</h1>
+    <nav><a href="#work">Кейсы ↓</a><button data-open="about">Обо мне ↗</button><a href="https://budu.jobs/cv/p/60d36f4c-8652-42f7-af88-2271ff233d40" target="_blank" rel="noreferrer">Резюме ↗</a><button data-open="contact">Контакты ↗</button></nav>
+  </section>
+  <section class="showcase" aria-label="Интерфейсы Близко">
+    <button data-open="catalog"><img src="assets/home.webp" alt="Каталог на главной"></button>
+    <a href="search.html"><img src="assets/search-refine.png" alt="Уточнение запроса"></a>
+    <a href="search.html"><img src="assets/search-results.webp" alt="Результаты поиска"></a>
+    <a href="payment.html"><img src="assets/payment-retry.png" alt="Повторная оплата через СБП"></a>
+  </section>
+  <section id="work" aria-label="Кейсы">
+    <a class="feature tracking" href="door.html">
+      <div>
+        <h2>Близко / «Оставить у двери»</h2>
+        <p>Спроектировал смену способа получения после оформления заказа</p>
+        <span>Смотреть кейс</span>
+      </div>
+      <figure class="door-art">
+        <figcaption>Схема переключателя в активном заказе</figcaption>
+        <div class="switch-row">Оставить у двери<i aria-hidden="true"></i></div>
+        <div class="switch-row locked">Оставить у двери<i aria-hidden="true"></i><small>Курьер уже в пути</small></div>
+      </figure>
+    </a>
+    <a class="feature" href="cart.html">
+      <div>
+        <h2>Близко / «Ничего не забыли?»</h2>
+        <p>Спроектировал подсказку с привычными товарами в корзине</p>
+        <span>Смотреть кейс</span>
+      </div>
+      <div class="art cart-art">
+        <img class="cart-phone" src="assets/cart.webp" alt="" loading="lazy" width="600" height="1300">
+        <div class="cart-zoom" aria-hidden="true"><img src="assets/cart.webp" alt="" loading="lazy"></div>
+      </div>
+    </a>
+    <a class="feature" href="search.html">
+      <div><h2>Близко / Поиск</h2><p>Показал, как уточнить запрос и найти товар с помощью подсказок</p><span>Смотреть кейс</span></div>
+      <div class="art"><img src="assets/search-empty.webp" alt=""><img src="assets/search-results.webp" alt=""></div>
+    </a>
+    <a class="feature" href="payment.html">
+      <div><h2>Близко / Оплата</h2><p>Разделил два сценария оплаты — ожидание ответа банка и повтор после отказа</p><span>Смотреть кейс</span></div>
+      <div class="art bank"><div><img src="assets/payment-wait.png" alt=""><img src="assets/payment-retry.png" alt=""></div><img src="assets/pay-bank.webp" alt=""></div>
+    </a>
+  </section>
+  <section class="more"><h2>Другие задачи в «Близко»</h2>
+    <button data-open="live">Статус заказа ↗</button>
+    <button data-open="catalog">Главная приложения ↗</button>
+    <button data-open="rating">Оценка товаров ↗</button>
+  </section>
+</main>
+<footer><button data-open="contact">Контакты ↗</button><a href="#">Наверх ↑</a></footer>
+<dialog id="about"><h2>Обо мне</h2>
+    <p>Я присоединился к «Близко» на этапе MVP. Проектировал сайт, приложение для покупателей и приложение для курьеров.</p>
+    <p>Вместе с продактом и разработчиками работаю над покупкой продуктов — от поиска товаров до отслеживания заказа.</p>
+    <small>В работе над сайтом и текстами мне помогал ИИ.</small>
+  </dialog>
+  <dialog id="contact"><h2>Контакты</h2>
+    <p>Почта, Telegram и телефон доступны по кнопке «Контакты» вверху моего резюме.</p>
+    <a class="ext" href="https://budu.jobs/cv/p/60d36f4c-8652-42f7-af88-2271ff233d40" target="_blank" rel="noopener noreferrer">Открыть резюме</a>
+  </dialog>
+  <dialog id="live">
+    <h2>Между сборкой и доставкой</h2>
+    <p>Команда хотела собирать больше оценок. Я предложил показывать весь путь заказа на экране блокировки iPhone, а после доставки просить оценку в той же Live Activity.</p>
+    <p>Заказ уже собран, а покупатель всё ещё видит «Собираем». Статус менялся только с выездом курьера. Покупатели спрашивали у поддержки, почему сборка так затянулась.</p>
+    <figure>
+      <figcaption>Схема статусов. Заказ собран и ждёт курьера. Цветом выделен этап, который видит покупатель.</figcaption>
+      <div class="routes"><div><b>4 шага</b><ol><li>Принят</li><li aria-current="step">Собираем</li><li>В пути</li><li>Доставлен</li></ol></div><div><b>5 шагов</b><ol><li>Принят</li><li>Собираем</li><li aria-current="step">Поиск курьера</li><li>В пути</li><li>Доставлен</li></ol></div></div>
+    </figure>
+    <p>В новой версии ожидание стало отдельным шагом. В макете Live Activity он называется «Поиск курьера», в сценарии приложения — «Ждём курьера». В обоих случаях сборка закончилась, а заказ ещё не в пути.</p>
+    <p>Влияние на обращения не измеряли. Для проверки я бы взял заказы, которые ждали курьера, и сравнил долю обращений про долгую сборку до и после изменения.</p>
+  </dialog>
+  <dialog id="catalog"><h2>Главная «Близко»</h2><p>Нужную категорию было трудно найти. На главной я разместил разделы каталога и быстрый переход к товарам, которые покупатель уже брал.</p><img src="assets/home.webp" alt="Главная «Близко»"></dialog>
+  <dialog id="rating"><h2>Оценка товаров</h2><p>Предложение оценить товары появляется в активном заказе, когда покупка уже оформлена. Вспомнить продукт помогают фотография и дата прошлой покупки.</p><img src="assets/rating.webp" alt="Оценка товара"></dialog>
+</body>
+</html>
